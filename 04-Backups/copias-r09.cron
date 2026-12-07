@@ -1,0 +1,5 @@
+# /etc/cron.d/copias-r09 en srv-servicios
+# R09F03 - Copias de seguridad programadas (hora del servidor, UTC)
+PATH=/usr/sbin:/usr/bin:/sbin:/bin
+0 2 * * * root /usr/local/sbin/backup-bd.sh
+30 2 * * * root /usr/local/sbin/backup-datos.sh

@@ -1,0 +1,7 @@
+# /etc/fail2ban/jail.local en srv-backup (R10F02)
+[sshd]
+enabled = true
+backend = systemd
+maxretry = 3
+findtime = 10m
+bantime = 10m
