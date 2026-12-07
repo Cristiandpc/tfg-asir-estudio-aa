@@ -1,0 +1,15 @@
+# Configuración del cliente WireGuard de empleado1 (R04)
+# En el equipo del usuario: /etc/wireguard/wg0.conf (permisos 600)
+# La clave privada NO se publica: se genera en el equipo del usuario con wg genkey.
+[Interface]
+PrivateKey = <CLAVE_PRIVADA_ELIMINADA>
+Address = 10.10.200.2/32
+
+[Peer]
+# Clave pública del túnel de pfSense (tun_wg0)
+PublicKey = yY7xYDsSb+fyq/8CjEzjfXoHlk6il0kjjX2Css/POTw=
+# En el laboratorio, 10.0.2.2 es el anfitrión que reenvía el UDP 51820 a la WAN de pfSense.
+# En una implantación real, la IP pública de la oficina.
+Endpoint = 10.0.2.2:51820
+AllowedIPs = 10.10.200.0/24, 10.10.99.0/24
+PersistentKeepalive = 25

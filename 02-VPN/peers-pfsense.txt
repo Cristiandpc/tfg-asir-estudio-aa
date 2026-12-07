@@ -1,0 +1,4 @@
+Peers de WireGuard en pfSense (túnel tun_wg0, 10.10.200.1/24, puerto UDP 51820)
+
+Nombre      Dirección en la VPN   Perfil
+empleado1   10.10.200.2/32        Usuario: solo Nextcloud (alias P_NEXTCLOUD); resto bloqueado
